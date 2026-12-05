@@ -1,0 +1,24 @@
+[19-Nov-2026 18:26:59 Asia/Tehran] PHP Warning:  Undefined array key "last_seen" in /home/netioir1/public_html/kp4000/test.php on line 1084
+[19-Nov-2026 18:26:59 Asia/Tehran] [test.php] TypeError: sync_device(): Argument #2 ($mac) must be of type string, array given, called in /home/netioir1/public_html/kp4000/test.php on line 1194 at /home/netioir1/public_html/kp4000/test.php:298
+[19-Nov-2026 18:27:29 Asia/Tehran] PHP Warning:  Undefined array key "last_seen" in /home/netioir1/public_html/kp4000/test.php on line 1084
+[19-Nov-2026 18:27:29 Asia/Tehran] [test.php] TypeError: sync_device(): Argument #2 ($mac) must be of type string, array given, called in /home/netioir1/public_html/kp4000/test.php on line 1194 at /home/netioir1/public_html/kp4000/test.php:298
+[19-Nov-2026 18:29:29 Asia/Tehran] PHP Warning:  Undefined array key "last_seen" in /home/netioir1/public_html/kp4000/test.php on line 1079
+[19-Nov-2026 18:29:29 Asia/Tehran] [test.php] TypeError: sync_device(): Argument #2 ($mac) must be of type string, array given, called in /home/netioir1/public_html/kp4000/test.php on line 1189 at /home/netioir1/public_html/kp4000/test.php:298
+[19-Nov-2026 18:29:59 Asia/Tehran] PHP Warning:  Undefined array key "last_seen" in /home/netioir1/public_html/kp4000/test.php on line 1079
+[19-Nov-2026 18:29:59 Asia/Tehran] [test.php] TypeError: sync_device(): Argument #2 ($mac) must be of type string, array given, called in /home/netioir1/public_html/kp4000/test.php on line 1189 at /home/netioir1/public_html/kp4000/test.php:298
+[19-Nov-2026 18:30:29 Asia/Tehran] PHP Warning:  Undefined array key "last_seen" in /home/netioir1/public_html/kp4000/test.php on line 1079
+[19-Nov-2026 18:30:29 Asia/Tehran] [test.php] TypeError: sync_device(): Argument #2 ($mac) must be of type string, array given, called in /home/netioir1/public_html/kp4000/test.php on line 1189 at /home/netioir1/public_html/kp4000/test.php:298
+[19-Nov-2026 18:30:59 Asia/Tehran] PHP Warning:  Undefined array key "last_seen" in /home/netioir1/public_html/kp4000/test.php on line 1079
+[19-Nov-2026 18:30:59 Asia/Tehran] [test.php] TypeError: sync_device(): Argument #2 ($mac) must be of type string, array given, called in /home/netioir1/public_html/kp4000/test.php on line 1189 at /home/netioir1/public_html/kp4000/test.php:298
+[19-Nov-2026 18:31:30 Asia/Tehran] PHP Warning:  Undefined array key "last_seen" in /home/netioir1/public_html/kp4000/test.php on line 1079
+[19-Nov-2026 18:31:30 Asia/Tehran] [test.php] TypeError: sync_device(): Argument #2 ($mac) must be of type string, array given, called in /home/netioir1/public_html/kp4000/test.php on line 1189 at /home/netioir1/public_html/kp4000/test.php:298
+[19-Nov-2026 18:31:59 Asia/Tehran] PHP Warning:  Undefined array key "last_seen" in /home/netioir1/public_html/kp4000/test.php on line 1079
+[19-Nov-2026 18:31:59 Asia/Tehran] [test.php] TypeError: sync_device(): Argument #2 ($mac) must be of type string, array given, called in /home/netioir1/public_html/kp4000/test.php on line 1189 at /home/netioir1/public_html/kp4000/test.php:298
+[19-Nov-2026 18:32:29 Asia/Tehran] PHP Warning:  Undefined array key "last_seen" in /home/netioir1/public_html/kp4000/test.php on line 1079
+[19-Nov-2026 18:32:29 Asia/Tehran] [test.php] TypeError: sync_device(): Argument #2 ($mac) must be of type string, array given, called in /home/netioir1/public_html/kp4000/test.php on line 1189 at /home/netioir1/public_html/kp4000/test.php:298
+[19-Nov-2026 18:32:59 Asia/Tehran] PHP Warning:  Undefined array key "last_seen" in /home/netioir1/public_html/kp4000/test.php on line 1079
+[19-Nov-2026 18:32:59 Asia/Tehran] [test.php] TypeError: sync_device(): Argument #2 ($mac) must be of type string, array given, called in /home/netioir1/public_html/kp4000/test.php on line 1189 at /home/netioir1/public_html/kp4000/test.php:298
+[19-Nov-2026 18:33:29 Asia/Tehran] PHP Warning:  Undefined array key "last_seen" in /home/netioir1/public_html/kp4000/test.php on line 1079
+[19-Nov-2026 18:33:29 Asia/Tehran] [test.php] TypeError: sync_device(): Argument #2 ($mac) must be of type string, array given, called in /home/netioir1/public_html/kp4000/test.php on line 1189 at /home/netioir1/public_html/kp4000/test.php:298
+[19-Nov-2026 18:33:59 Asia/Tehran] PHP Warning:  Undefined array key "last_seen" in /home/netioir1/public_html/kp4000/test.php on line 1079
+[19-Nov-2026 18:33:59 Asia/Tehran] [test.php] TypeError: sync_device(): Argument #2 ($mac) must be of type string, array given, called in /home/netioir1/public_html/kp4000/test.php on line 1189 at /home/netioir1/public_html/kp4000/test.php:298
